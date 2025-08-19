@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2008
+
+Project("{7DB207C6-A9F6-F3F1-FAC3-DE57C06EF508}") = "Little-Lost-Robot-master-9cc4093ed97c89ac61e5c1058886de13f93b2df6", "Assembly-CSharp-firstpass.csproj", "{2A83FE67-0F95-0854-CC79-AFCCEBB64ED5}"
+EndProject
+Project("{7DB207C6-A9F6-F3F1-FAC3-DE57C06EF508}") = "Little-Lost-Robot-master-9cc4093ed97c89ac61e5c1058886de13f93b2df6", "Assembly-CSharp.csproj", "{8A7EC2F7-2EA6-B136-553A-57A197602A10}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A83FE67-0F95-0854-CC79-AFCCEBB64ED5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A83FE67-0F95-0854-CC79-AFCCEBB64ED5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A83FE67-0F95-0854-CC79-AFCCEBB64ED5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A83FE67-0F95-0854-CC79-AFCCEBB64ED5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A7EC2F7-2EA6-B136-553A-57A197602A10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A7EC2F7-2EA6-B136-553A-57A197602A10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A7EC2F7-2EA6-B136-553A-57A197602A10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A7EC2F7-2EA6-B136-553A-57A197602A10}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(MonoDevelopProperties) = preSolution
+		StartupItem = Assembly-CSharp.csproj
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2015
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Little Lost Robot - FinalProject.CSharp.Plugins", "Little Lost Robot - FinalProject.CSharp.Plugins.csproj", "{8E3F23D3-BE99-2A3D-41AE-D5D56B87B82F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Little Lost Robot - FinalProject.CSharp", "Little Lost Robot - FinalProject.CSharp.csproj", "{66A4D534-4A92-0948-A816-D7C9DEFA0170}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8E3F23D3-BE99-2A3D-41AE-D5D56B87B82F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E3F23D3-BE99-2A3D-41AE-D5D56B87B82F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E3F23D3-BE99-2A3D-41AE-D5D56B87B82F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E3F23D3-BE99-2A3D-41AE-D5D56B87B82F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66A4D534-4A92-0948-A816-D7C9DEFA0170}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66A4D534-4A92-0948-A816-D7C9DEFA0170}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66A4D534-4A92-0948-A816-D7C9DEFA0170}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66A4D534-4A92-0948-A816-D7C9DEFA0170}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
